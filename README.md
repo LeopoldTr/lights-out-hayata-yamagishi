@@ -1,5 +1,7 @@
 # Lights Out: the Hayata–Yamagishi conjectures in Lean 4
 
+The proofs and the code were produced with AI agents (Claude) and checked by Lean. No mathematician has reviewed them.
+
 Lean 4 proofs and kernel-checked counterexamples for the five conjectures of section 4 of
 Y. Hayata and M. Yamagishi, *On weight-one solvable configurations of the Lights Out puzzle*,
 Involve 12:4 (2019) 713–720.
@@ -62,9 +64,8 @@ argument is in [PROOF.md](PROOF.md).
 
 Every final theorem depends only on the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
-The proofs and the code were produced with AI agents (Claude) and checked by Lean. No
-mathematician has reviewed them. Lean guarantees that the formal statements are proved; whether
-they say what the paper means is for the reader to judge, and the statements are short.
+Lean guarantees that the formal statements are proved; whether they say what the paper means is for
+the reader to judge, and the statements are short.
 
 ## Checking it yourself
 
